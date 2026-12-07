@@ -10,7 +10,7 @@
 #include "transport/ble_data_service.h"
 
 #define SAMPLE_PERIOD_MS 20
-#define MAX_SAMPLES 1000
+#define MAX_SAMPLES 3000
 
 #define BLE_PKT_SAMPLE 0x01
 #define BLE_PKT_BEGIN  0x10
